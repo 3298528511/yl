@@ -1,0 +1,256 @@
+/* ============================================
+   家乡美专题网站 —— 桂林全州
+   作者：蒋必胜  学号：255102030106
+   ============================================ */
+
+* { margin: 0; padding: 0; }
+
+body {
+    font-family: "Microsoft YaHei", "SimSun", sans-serif;
+    font-size: 14px;
+    line-height: 1.7;
+    color: #2f3b33;
+    background: #e8efe5;
+}
+
+/* ---------- 总体表格布局 ---------- */
+.main-table {
+    margin: 12px auto;
+    background: #ffffff;
+    border: 1px solid #a9c4ae;
+    box-shadow: 0 0 18px rgba(42, 111, 94, .18);
+}
+
+/* ---------- 头部：logo 与标语 ---------- */
+.header {
+    background: linear-gradient(90deg, #2a6f5e, #3c9179);
+    padding: 10px 18px;
+    color: #fff;
+}
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #fff;
+    text-shadow: 1px 1px 3px rgba(0,0,0,.3);
+}
+.logo-mark {
+    display: inline-block;
+    background: #c8a45c;
+    color: #2a6f5e;
+    font-size: 16px;
+    padding: 2px 8px;
+    border-radius: 4px;
+    vertical-align: middle;
+    margin-right: 6px;
+}
+.logo small {
+    font-size: 15px;
+    font-weight: normal;
+    color: #e8d9a8;
+}
+.slogan {
+    font-size: 13px;
+    color: #d8efe4;
+    letter-spacing: 1px;
+}
+
+/* ---------- banner 横幅 ---------- */
+.banner {
+    height: 180px;
+    overflow: hidden;
+    background: #2a6f5e;
+}
+.banner img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+/* ---------- 导航栏 ---------- */
+.nav {
+    background: #37806d;
+    border-top: 3px solid #c8a45c;
+    text-align: center;
+}
+.nav a {
+    display: inline-block;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 11px 32px;
+    font-size: 15px;
+    font-weight: bold;
+    transition: background .3s, color .3s;
+}
+.nav a:hover {
+    background: #c8a45c;
+    color: #254f43;
+}
+.nav a.active {
+    background: #c8a45c;
+    color: #254f43;
+}
+
+/* ---------- 内容区 ---------- */
+.content { padding: 20px; }
+.side {
+    width: 200px;
+    vertical-align: top;
+    background: #f0f6f0;
+    border: 1px solid #d4e3d6;
+    padding: 15px;
+}
+.main {
+    vertical-align: top;
+    padding: 0 0 0 22px;
+}
+
+/* ---------- 标题 ---------- */
+h1 {
+    font-size: 24px;
+    color: #2a6f5e;
+    border-bottom: 2px solid #c8a45c;
+    padding-bottom: 8px;
+    margin-bottom: 14px;
+}
+h2 {
+    font-size: 18px;
+    color: #3c9179;
+    margin: 18px 0 8px;
+    border-left: 4px solid #c8a45c;
+    padding-left: 10px;
+}
+h3 {
+    font-size: 15px;
+    color: #2a6f5e;
+    margin-bottom: 10px;
+}
+p { margin-bottom: 10px; text-align: justify; }
+
+/* ---------- 侧栏列表 ---------- */
+.side-list { list-style: none; margin-bottom: 18px; }
+.side-list li {
+    border-bottom: 1px dashed #b9cfbe;
+    padding: 6px 0;
+}
+.side-list a {
+    color: #2f5c4e;
+    text-decoration: none;
+}
+.side-list a:hover { color: #c8a45c; text-decoration: underline; }
+
+/* ---------- 超链接样式 ---------- */
+a { color: #2a6f5e; }
+a:hover { color: #c8791c; }
+
+/* ---------- 图片 ---------- */
+.scenery-img {
+    border: 3px solid #d4e3d6;
+    border-radius: 4px;
+    max-width: 100%;
+}
+.preview-img {
+    width: 100%;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 4px 4px 0 0;
+}
+.preview-box {
+    border: 1px solid #d4e3d6;
+    border-radius: 4px;
+    overflow: hidden;
+    text-align: center;
+    background: #fff;
+}
+.preview-box a {
+    display: block;
+    padding: 8px;
+    color: #2a6f5e;
+    font-weight: bold;
+    text-decoration: none;
+}
+.preview-box a:hover { background: #f0f6f0; }
+
+/* ---------- 图文条目 ---------- */
+.item {
+    border-bottom: 1px dashed #c9d8cb;
+    padding: 12px 0;
+    overflow: hidden;
+}
+.item img {
+    width: 180px;
+    height: 120px;
+    object-fit: cover;
+    float: left;
+    margin-right: 16px;
+    border: 2px solid #d4e3d6;
+    border-radius: 4px;
+}
+.item h3 { margin-bottom: 6px; }
+
+/* ---------- 表单与按钮 ---------- */
+.form-table td { padding: 8px 6px; }
+.form-table label { color: #2a6f5e; font-weight: bold; }
+input[type="text"], input[type="email"], select, textarea {
+    border: 1px solid #9db8a5;
+    border-radius: 3px;
+    padding: 7px 9px;
+    font-family: inherit;
+    font-size: 14px;
+    color: #2f3b33;
+    background: #fbfdfb;
+}
+input[type="text"]:focus, textarea:focus, select:focus {
+    border-color: #2a6f5e;
+    outline: none;
+}
+textarea { width: 380px; height: 90px; resize: vertical; }
+.btn {
+    background: #2a6f5e;
+    color: #fff;
+    border: none;
+    border-radius: 3px;
+    padding: 9px 26px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background .3s;
+}
+.btn:hover { background: #c8791c; }
+.btn-reset { background: #8a9c8e; }
+.btn-reset:hover { background: #6c7d70; }
+
+/* ---------- 页尾 ---------- */
+.footer {
+    background: #2a6f5e;
+    color: #d8efe4;
+    text-align: center;
+    padding: 12px;
+    font-size: 12px;
+    line-height: 1.8;
+}
+.footer a { color: #e8d9a8; }
+
+/* ---------- CSS 动画 ---------- */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(12px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+.fade { animation: fadeIn .9s ease both; }
+
+@keyframes marquee {
+    from { transform: translateX(100%); }
+    to   { transform: translateX(-100%); }
+}
+.notice {
+    overflow: hidden;
+    white-space: nowrap;
+    background: #fbf6e6;
+    border: 1px solid #e6d6a0;
+    padding: 5px 0;
+    color: #8a6d1c;
+}
+.notice span {
+    display: inline-block;
+    animation: marquee 18s linear infinite;
+}
